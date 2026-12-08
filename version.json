@@ -1,12 +1,12 @@
 {
-  "version": "1.1.7",
-  "versionCode": 3,
-  "notes": "1.1.7：全新大厅（形象 / 枪支方案 / 玩家主页 / 战绩）、团队竞技 3v5（40 击杀）、新地图布局、匕首 / 破片手雷 / 卧倒、枪械手感与音效重做、分状态灵敏度与陀螺仪、清理缓存；修复多项稳定性问题。配件系统即将开放。",
+  "version": "1.1.8",
+  "versionCode": 4,
+  "notes": "1.1.8：新名称「枪战前线：FRONTLINE」与启动动画；建筑/地面/室内全面做旧写实化，所有建筑（含商店、加油站、车库、小亭、棚屋、仓库）带随机家具；街道障碍与报废车辆重做；第一人称五指手套双手与手臂（按真实比例，所有武器与投掷物物理贴合握持）；投掷物动作与模型；HUD 布局、滑铲自动起身、翻越/攀爬、坠落伤害、玻璃；困难模式队友击杀上限与伤害调整。",
   "force": false,
   "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/latest/download/qiangzhan.apk",
   "chunks": {
-    "tag": "v1.1.7",
-    "manifest": "apk/3/manifest.json"
+    "tag": "v1.1.8",
+    "manifest": "apk/4/manifest.json"
   },
   "mirrors": []
 }
