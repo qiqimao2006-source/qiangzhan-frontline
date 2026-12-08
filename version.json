@@ -1,0 +1,7 @@
+{
+  "version": "0.1.0",
+  "versionCode": 1,
+  "notes": "首个测试版：单人练习（废弃城市）、三档难度、20式步枪 / AR-30 狙击枪 / USP 手枪、烟雾弹与闪光弹。",
+  "force": false,
+  "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/latest/download/qiangzhan.apk"
+}
