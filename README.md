@@ -1,8 +1,22 @@
 # 枪战前线 (Frontline Gunfight)
 
-这个仓库只用于发布安卓安装包和游戏内的更新检查（`version.json`）。
+这个仓库只用于发布安卓安装包和游戏内的更新检查（`version.json`），不包含源代码。
 
-- 下载最新版本：https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/latest/download/qiangzhan.apk
-- 更新信息：https://qiqimao2006-source.github.io/qiangzhan-frontline/version.json
+- 最新版本：**1.1.7**
+- 直接下载：https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/latest/download/qiangzhan.apk
+- 国内加速（游戏内自动使用）：安装包按 <20 MB 分片存放在 `apk/<versionCode>/`，通过 jsDelivr（cdn / fastly / gcore）并行下载并校验 SHA-256，失败时回退到 GitHub Release。
+- 更新信息：`version.json`（jsDelivr / GitHub Pages）
 
-非商业个人作品，无广告、无内购。
+## 1.1.7 更新内容
+- 稳定性修复：修正对局中定时回调访问已释放对象、场景切换时的节点报错与退出时的资源泄漏
+- 全新大厅：3D 机库与可旋转士兵、形象（4 套迷彩）、枪支方案（主/副武器与投掷物搭配）、玩家主页、战绩（最近 20 场详细报告，生涯数据累计）
+- 团队竞技 3v5：你 + 2 名 AI 队友 对抗 5 名敌人，先到 40 击杀获胜
+- 新地图布局「废弃城市」：更多可进入的小型建筑、楼梯与门洞全部重新校验
+- 匕首（轻击 / 重击）、破片手雷（可预热、物理抛物线预览）、卧倒、弹药掉落、检视动作
+- 枪械手感：弹簧式后坐、按枪械区分的震屏与震动、分层枪声、连射枪口余烟；拉栓 / 拉机柄 / 套筒 / 弹匣音效按动作同步，换弹丢出空弹匣
+- 动态准星（与真实散布一致）、命中标记（爆头 / 击杀变红）
+- 设置分页：画面（低/中/高、30/60/90/120 帧，按设备档位限制组合）、操作（分状态灵敏度、陀螺仪）、声音与震动、账号（改名、退出、清理缓存）
+- 生命自动恢复、角色实时阴影、按表面区分的弹着效果
+- 配件系统即将开放
+
+非商业个人作品，无广告、无内购。素材授权见游戏内 / 源码仓库 CREDITS。

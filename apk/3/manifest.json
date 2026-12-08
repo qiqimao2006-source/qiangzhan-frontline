@@ -1,0 +1,38 @@
+{
+ "file": "qiangzhan.apk",
+ "size": 105069821,
+ "sha256": "a8db9ccbc1b1b9562a238ee9a24ea55e4c7538ae83a520536dc9154fe40f59c0",
+ "part_size": 19922944,
+ "parts": [
+  {
+   "name": "part-00",
+   "size": 19922944,
+   "sha256": "3c6405bf85e94b1920391bf15da1a4606daed64182bf4e8d89313a0fa297e0a9"
+  },
+  {
+   "name": "part-01",
+   "size": 19922944,
+   "sha256": "16d823698dc5ad966d8a2658f4455b9c58e59e5f5ecb306d3fc780e7a456202a"
+  },
+  {
+   "name": "part-02",
+   "size": 19922944,
+   "sha256": "ea27f6044804b740a817cba9085deb3ddd674cd603d69e6bd2e81054860f922b"
+  },
+  {
+   "name": "part-03",
+   "size": 19922944,
+   "sha256": "7025bae752f67c5e646247b1fd08dc28cd61298c06fbd4944931dcc749509b3d"
+  },
+  {
+   "name": "part-04",
+   "size": 19922944,
+   "sha256": "369c2ee541508dec1010b5ae9ef8776ca1ec023ead911a12b5dd4a2d76edb096"
+  },
+  {
+   "name": "part-05",
+   "size": 5455101,
+   "sha256": "9f649300c964c59f2acf5663124c559336da938aaf1148480377872e0c64e01d"
+  }
+ ]
+}
