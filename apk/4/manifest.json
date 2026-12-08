@@ -1,0 +1,68 @@
+{
+ "file": "qiangzhan.apk",
+ "size": 235938244,
+ "sha256": "7eb580cab09dbde65861d47b718e426b458c7ef9d3fd529e510e521a88307cc5",
+ "part_size": 19922944,
+ "parts": [
+  {
+   "name": "part-00",
+   "size": 19922944,
+   "sha256": "7c88a1e46cf0547ccde9661ca1a5ad784783d16b8df3ec8ec1fc39bc60017ed6"
+  },
+  {
+   "name": "part-01",
+   "size": 19922944,
+   "sha256": "1f91b7a830ad3a3d233a14330c10ee4b13fbb4871f1b670e8dd7ac29bf2dd715"
+  },
+  {
+   "name": "part-02",
+   "size": 19922944,
+   "sha256": "76b3efbd29d5ca4dd8f8b60964ca4640a75c3a076c39710c35814204514817bb"
+  },
+  {
+   "name": "part-03",
+   "size": 19922944,
+   "sha256": "fcdec382cb4d2cad99b856853ff009c75bfb706b7422192b061f2e58133d1189"
+  },
+  {
+   "name": "part-04",
+   "size": 19922944,
+   "sha256": "c0ff65ad85df435d121cde1384a1521380810b4ad0644c5f3e2d99ec1ac80ad6"
+  },
+  {
+   "name": "part-05",
+   "size": 19922944,
+   "sha256": "00b5c7f3e5d9c69c8a60cb6a9ba94f5ef05890bb3e963dbd26aed5a21286505d"
+  },
+  {
+   "name": "part-06",
+   "size": 19922944,
+   "sha256": "5e5dd7413437720408a9b01fc7e5738e6fa2af734ab088feb69fb5be3a3a5826"
+  },
+  {
+   "name": "part-07",
+   "size": 19922944,
+   "sha256": "ff36abd96c9d45e0a42f14f5847e97196d584cf1278b9907ccb8c4148b02faad"
+  },
+  {
+   "name": "part-08",
+   "size": 19922944,
+   "sha256": "9924699ad91f9a7abce356f11b0b88c898af2de504d8a4e70ea43a4cf07f9027"
+  },
+  {
+   "name": "part-09",
+   "size": 19922944,
+   "sha256": "ceafb1612e0dee363cc69e96b147a3f78417b574a8058f9bcf96d98c069c82a3"
+  },
+  {
+   "name": "part-10",
+   "size": 19922944,
+   "sha256": "b3794fecba137a89d04138c8ae802fe5ca4e853f867c34b3329fea9ab24f2e8f"
+  },
+  {
+   "name": "part-11",
+   "size": 16785860,
+   "sha256": "a29fcd6e190e46993cf6abb8c4707c19d92e2f71c518af7a3a01e5a7dc319578"
+  }
+ ]
+}
