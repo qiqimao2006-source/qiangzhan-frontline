@@ -1,7 +1,12 @@
 {
-  "version": "0.1.0",
-  "versionCode": 1,
-  "notes": "首个测试版：单人练习（废弃城市）、三档难度、20式步枪 / AR-30 狙击枪 / USP 手枪、烟雾弹与闪光弹。",
+  "version": "1.1.7",
+  "versionCode": 3,
+  "notes": "1.1.7：全新大厅（形象 / 枪支方案 / 玩家主页 / 战绩）、团队竞技 3v5（40 击杀）、新地图布局、匕首 / 破片手雷 / 卧倒、枪械手感与音效重做、分状态灵敏度与陀螺仪、清理缓存；修复多项稳定性问题。配件系统即将开放。",
   "force": false,
-  "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/latest/download/qiangzhan.apk"
+  "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/latest/download/qiangzhan.apk",
+  "chunks": {
+    "tag": "v1.1.7",
+    "manifest": "apk/3/manifest.json"
+  },
+  "mirrors": []
 }
