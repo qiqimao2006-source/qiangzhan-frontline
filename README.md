@@ -2,7 +2,7 @@
 
 这个仓库只用于发布安卓安装包和游戏内的更新检查（`version.json`），不包含源代码。
 
-- 最新版本：**1.1.8**
+- 最新版本：**1.1.10**
 - 直接下载：https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/latest/download/qiangzhan.apk
 - 国内加速（游戏内自动使用）：安装包按 <20 MB 分片存放在 `apk/<versionCode>/`，通过 jsDelivr（cdn / fastly / gcore）并行下载并校验 SHA-256，失败时回退到 GitHub Release。
 - 更新信息：`version.json`（jsDelivr / GitHub Pages）
@@ -31,6 +31,11 @@
 - 配件系统即将开放
 
 非商业个人作品，无广告、无内购。素材授权见游戏内 / 源码仓库 CREDITS。
+
+### 1.1.10
+- 删除楼梯下方多余的实心三角块（保留踏步与碰撞）；删除废墟楼顶上悬空的横梁
+- 所有墙体碰撞加厚，防止穿墙
+- 未在真机上验证
 
 ### 1.1.9
 - 修复穿墙 / 穿楼梯 / 楼梯口被地板盖住；新增防穿模保护；删除所有窗户横格；仓库屋顶贴合墙体
