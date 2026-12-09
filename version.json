@@ -1,12 +1,12 @@
 {
-  "version": "1.1.9",
-  "versionCode": 5,
-  "notes": "1.1.9：修复穿墙/穿楼梯/楼梯口被地板盖住（防穿模保护）、删除所有窗户横格、仓库屋顶贴合墙体；修复更新提示反复弹出；新启动图标；降低显存与默认画质（更流畅）；废弃城市地图缩略图更新。",
+  "version": "1.1.10",
+  "versionCode": 6,
+  "notes": "1.1.10：删除楼梯下多余实心块与废墟楼顶悬空横梁，加厚墙体碰撞以防穿墙。",
   "force": false,
   "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/latest/download/qiangzhan.apk",
   "chunks": {
-    "tag": "v1.1.9",
-    "manifest": "apk/5/manifest.json"
+    "tag": "v1.1.10",
+    "manifest": "apk/6/manifest.json"
   },
   "mirrors": []
 }
