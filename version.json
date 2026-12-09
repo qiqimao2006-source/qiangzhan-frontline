@@ -1,12 +1,12 @@
 {
-  "version": "2.1.2",
-  "versionCode": 12,
-  "notes": "2.1.2：加载界面换成干净的地图图（去掉残留的旧加载文字）。未在真机上验证。",
+  "version": "2.1.3",
+  "versionCode": 13,
+  "notes": "2.1.3：大厅布局调整（模式选择在右侧，枪械方案与形象在左侧）；修复小店招牌文字镜像并做旧；低端机卡顿优化：对局前后台预载音效与枪械贴图、HUD 刷新减负、低画质预设与弱机自动判定加强（高配手机画质不变）。未在真机上验证。",
   "force": false,
   "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/latest/download/qiangzhan.apk",
   "chunks": {
-    "tag": "v2.1.2",
-    "manifest": "apk/12/manifest.json"
+    "tag": "v2.1.3",
+    "manifest": "apk/13/manifest.json"
   },
   "mirrors": []
 }
