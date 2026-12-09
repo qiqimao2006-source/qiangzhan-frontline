@@ -1,12 +1,12 @@
 {
-  "version": "1.1.11",
-  "versionCode": 7,
-  "notes": "1.1.11：删除所有没有碰撞的幻影墙和假封门（共 44 处），门窗洞恢复为真实开口。",
+  "version": "2.0",
+  "versionCode": 8,
+  "notes": "2.0：启动只保留作者工作室 logo；删除倒塌房悬空水泥板；桌面图标文字完整显示。",
   "force": false,
   "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/latest/download/qiangzhan.apk",
   "chunks": {
-    "tag": "v1.1.11",
-    "manifest": "apk/7/manifest.json"
+    "tag": "v2.0",
+    "manifest": "apk/8/manifest.json"
   },
   "mirrors": []
 }
