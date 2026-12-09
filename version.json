@@ -1,12 +1,12 @@
 {
-  "version": "2.1.5",
-  "versionCode": 15,
-  "notes": "2.1.5：士兵姿势与清晰度：大厅士兵脖子放松不再仰头、枪离身体更远减少穿模、手腕扭转角度收紧、士兵贴图各向异性过滤更清晰（仅士兵）。未在真机上验证。",
+  "version": "2.1.6",
+  "versionCode": 16,
+  "notes": "2.1.6：更新下载提速（国内）：版本检查并行探测并加入 ghfast.top / gh-proxy.com / ghproxy.net 代理线路，首个有效回复后最多再等 3 秒取最高版本；分块下载 4 线程、多线路轮换、逐块 SHA-256 校验、失败换线重试并续传；含 2.1.5 的士兵姿势修正（脖子放松、枪离身体更远、手腕扭转收紧）与士兵贴图更清晰。未在真机上验证。",
   "force": false,
   "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/latest/download/qiangzhan.apk",
   "chunks": {
-    "tag": "v2.1.5",
-    "manifest": "apk/15/manifest.json"
+    "tag": "v2.1.6",
+    "manifest": "apk/16/manifest.json"
   },
   "mirrors": []
 }
