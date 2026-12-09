@@ -2,7 +2,7 @@
 
 这个仓库只用于发布安卓安装包和游戏内的更新检查（`version.json`），不包含源代码。
 
-- 最新版本：**2.1**
+- 最新版本：**2.1.1**
 - 直接下载：https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/latest/download/qiangzhan.apk
 - 国内加速（游戏内自动使用）：安装包按 <20 MB 分片存放在 `apk/<versionCode>/`，通过 jsDelivr（cdn / fastly / gcore）并行下载并校验 SHA-256，失败时回退到 GitHub Release。
 - 更新信息：`version.json`（jsDelivr / GitHub Pages）
@@ -31,6 +31,10 @@
 - 配件系统即将开放
 
 非商业个人作品，无广告、无内购。素材授权见游戏内 / 源码仓库 CREDITS。
+
+### 2.1.1
+- 打击感增强：每发更强的后坐与枪身抖动、命中准心闪光和更大的命中标记、爆头/身体/击杀各有不同的命中音、敌人中弹被推开
+- 未在真机上验证
 
 ### 2.1
 - 配件系统（瞄具/枪口/握把/枪托/弹匣）、枪支方案；换弹速度调整、自动换弹、开火键改为子弹形状
