@@ -1,12 +1,12 @@
 {
-  "version": "2.1.3",
-  "versionCode": 13,
-  "notes": "2.1.3：大厅布局调整（模式选择在右侧，枪械方案与形象在左侧）；修复小店招牌文字镜像并做旧；低端机卡顿优化：对局前后台预载音效与枪械贴图、HUD 刷新减负、低画质预设与弱机自动判定加强（高配手机画质不变）。未在真机上验证。",
+  "version": "2.1.4",
+  "versionCode": 14,
+  "notes": "2.1.4：触控按键重新设计：开火（斜放的步枪子弹）、跳跃、卧倒、蹲伏改为深灰半透明圆盘配白色士兵剪影图标（含2.1.3内容：大厅布局调整、小店招牌文字修复、低端机卡顿优化）。未在真机上验证。",
   "force": false,
   "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/latest/download/qiangzhan.apk",
   "chunks": {
-    "tag": "v2.1.3",
-    "manifest": "apk/13/manifest.json"
+    "tag": "v2.1.4",
+    "manifest": "apk/14/manifest.json"
   },
   "mirrors": []
 }
