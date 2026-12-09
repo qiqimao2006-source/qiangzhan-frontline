@@ -1,12 +1,12 @@
 {
-  "version": "2.0",
-  "versionCode": 8,
-  "notes": "2.0：启动只保留作者工作室 logo；删除倒塌房悬空水泥板；桌面图标文字完整显示。",
+  "version": "2.0.1",
+  "versionCode": 9,
+  "notes": "2.0.1：桌面图标恢复为 1.1.11 原样；保留 2.0 的启动画面改动与悬空水泥板删除。",
   "force": false,
   "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/latest/download/qiangzhan.apk",
   "chunks": {
-    "tag": "v2.0",
-    "manifest": "apk/8/manifest.json"
+    "tag": "v2.0.1",
+    "manifest": "apk/9/manifest.json"
   },
   "mirrors": []
 }
