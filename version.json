@@ -1,12 +1,12 @@
 {
-  "version": "1.1.10",
-  "versionCode": 6,
-  "notes": "1.1.10：删除楼梯下多余实心块与废墟楼顶悬空横梁，加厚墙体碰撞以防穿墙。",
+  "version": "1.1.11",
+  "versionCode": 7,
+  "notes": "1.1.11：删除所有没有碰撞的幻影墙和假封门（共 44 处），门窗洞恢复为真实开口。",
   "force": false,
   "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/latest/download/qiangzhan.apk",
   "chunks": {
-    "tag": "v1.1.10",
-    "manifest": "apk/6/manifest.json"
+    "tag": "v1.1.11",
+    "manifest": "apk/7/manifest.json"
   },
   "mirrors": []
 }
