@@ -1,19 +1,19 @@
 {
  "channel": "frontline2",
  "package": "com.qiqimao.frontline2",
- "versionCode": 4,
- "versionName": "3.0.3-fix1",
- "version": "3.0.3-fix1",
- "notes": "3.0.3-fix1 修复版：室内枪声重做；水声恢复（不刺耳、可听见）；穿模修复，未知建模删除；玻璃与水花粒子更真实；士兵去积木化；高清枪械在低画质下可见；招牌老旧化、建筑内部高清、加油站高清；新增游戏内更新（镜像线路下载）。",
- "size": 92995256,
- "sha256": "ab2ba62ae8220b8d7a9161bc43620936b5be968c3b10063c00f948b3d049aeb4",
+ "versionCode": 5,
+ "versionName": "3.0.4-fix2",
+ "version": "3.0.4-fix2",
+ "notes": "3.0.4-fix2: 双层小店三跑楼梯可达二层（玩家/AI），悬空楼梯消除，一层小店悬空竖招牌删除（二层招牌双支架贴墙），室内眼高黑线管线移到墙边天花板下并带碰撞，阳台加支撑柱。",
+ "size": 92999352,
+ "sha256": "b76cedd4ce2f9dee845c9294969468744b88c1b27ae26cff42a6d2e5c96dd895",
  "force": false,
  "minVersionCode": 0,
  "chunks": {
-  "tag": "frontline2-v3.0.3-fix1-code4",
-  "manifest": "frontline2/apk/4/manifest.json",
+  "tag": "frontline2-v3.0.4-fix2-code5",
+  "manifest": "frontline2/apk/5/manifest.json",
   "part_size": 5242880,
   "count": 18
  },
- "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.0.3-fix1-code4/frontline2-3.0.3-fix1.apk"
+ "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.0.4-fix2-code5/frontline2-3.0.4-fix2.apk"
 }
