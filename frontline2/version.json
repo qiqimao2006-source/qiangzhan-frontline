@@ -1,23 +1,23 @@
 {
  "channel": "frontline2",
  "package": "com.qiqimao.frontline2",
- "versionCode": 18,
- "versionName": "3.3.2",
- "version": "3.3.2",
- "notes": "3.3.2：联机延迟/断联再优化（死连接14秒早发现切换、客人5秒本节点重敲门、重连8次约90秒恢复窗口、记住上次成功中继节点、抗队列积压丢旧状态/语音包、关键消息按实测延迟自适应重发、好线路状态频率25/18Hz）；联机语音改听筒/麦克风双圆钮（听筒默认打开收听全部、麦克风默认关闭带红色禁音徽标，房间与对局同步）；华为P30Pro专项性能第二轮（追55帧、动态环反应更快、防清晰度横跳、粒子/远景再收，不降清晰度下限）；大厅右手改环抱握把不再平贴固定、呼吸微动，左手改手掌握住护木不再托着；玩家主页点士兵在右侧放大上半身、再点还原，可拖动旋转。真机联机延迟/断联、语音收听开麦、P30Pro帧数与大厅观感待实测。",
- "size": 136010257,
- "sha256": "d0ae35c075fa54d7a5c53cde204e110be0311704f2f4f535a7a6d0ab46a524c3",
+ "versionCode": 19,
+ "versionName": "3.3.3",
+ "version": "3.3.3",
+ "notes": "3.3.3：完整版低端流畅管线（图集/LOD/遮挡剔除/烘焙光影AO/预合并，画质清晰不降下限）；nova12（含活力版）低画质解锁120Hz上限识别；低端建筑资源即时加载、地图卡点全图修复（加油岛防卡）、工厂小房子穿模修复；检视/枪械操作音效重做不再可爱、拔弹匣手/小臂扭曲修复、手枪检视双手贴合、狙击开镜镜片飞出/黑线修复、刀握法照参考图；UI点击声变柔和；更新下载：整包直达显示速度、线路增至41条可手动选线、测速卡死10分钟修复、低端/P30Pro下载专项加速；好友1V1与好友AI对战界面分开；玩家主页默认放大上半身、换头像先提示、双手握枪贴合与建模细节；联机状态面板移至中间偏右半透明、麦克风图标改圆润。真机帧数/120Hz显示、下载速度、联机与观感听感待实测。",
+ "size": 138150834,
+ "sha256": "426a194f2167f08afd574f3806223cbf6d37f5ca5983c93c7d7640e34153517d",
  "force": false,
  "minVersionCode": 0,
  "chunks": {
-  "tag": "frontline2-v3.3.2-code18",
-  "manifest": "frontline2/apk/18/manifest.json",
+  "tag": "frontline2-v3.3.3-code19",
+  "manifest": "frontline2/apk/19/manifest.json",
   "part_size": 5242880,
-  "count": 26
+  "count": 27
  },
  "delta": {
-  "blocks": "frontline2/apk/18/blocks.json",
+  "blocks": "frontline2/apk/19/blocks.json",
   "block_size": 262144
  },
- "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.3.2-code18/frontline2-3.3.2.apk"
+ "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.3.3-code19/frontline2-3.3.3.apk"
 }
