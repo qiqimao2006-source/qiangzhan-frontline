@@ -1,0 +1,44 @@
+name: Assemble frontline2 3.3.3 APK
+
+on:
+  push:
+    paths:
+      - ".github/workflows/assemble-frontline2-3.3.3.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Assemble APK from chunks and verify
+        run: |
+          set -euo pipefail
+          ls -l frontline2/apk/19/
+          cat frontline2/apk/19/part-00 frontline2/apk/19/part-01 frontline2/apk/19/part-02 frontline2/apk/19/part-03 frontline2/apk/19/part-04 frontline2/apk/19/part-05 frontline2/apk/19/part-06 frontline2/apk/19/part-07 frontline2/apk/19/part-08 frontline2/apk/19/part-09 frontline2/apk/19/part-10 frontline2/apk/19/part-11 frontline2/apk/19/part-12 frontline2/apk/19/part-13 frontline2/apk/19/part-14 frontline2/apk/19/part-15 frontline2/apk/19/part-16 frontline2/apk/19/part-17 frontline2/apk/19/part-18 frontline2/apk/19/part-19 frontline2/apk/19/part-20 frontline2/apk/19/part-21 frontline2/apk/19/part-22 frontline2/apk/19/part-23 frontline2/apk/19/part-24 frontline2/apk/19/part-25 frontline2/apk/19/part-26 > frontline2-3.3.3.apk
+          size=$(stat -c%s frontline2-3.3.3.apk)
+          echo "size=$size"
+          test "$size" = "138150834"
+          echo "426a194f2167f08afd574f3806223cbf6d37f5ca5983c93c7d7640e34153517d  frontline2-3.3.3.apk" | sha256sum -c -
+
+      - name: Create pre-release and upload APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if gh release view frontline2-v3.3.3-code19 >/dev/null 2>&1; then
+            gh release upload frontline2-v3.3.3-code19 frontline2-3.3.3.apk --clobber
+            gh release edit frontline2-v3.3.3-code19 --prerelease --title "frontline2 3.3.3 code19"
+          else
+            gh release create frontline2-v3.3.3-code19 frontline2-3.3.3.apk \
+              --prerelease \
+              --title "frontline2 3.3.3 code19" \
+              --notes "frontline2 3.3.3 (versionCode 19) whole-package direct download. Assembled in GitHub Actions from frontline2/apk/19/part-00..26; size 138150834 bytes; SHA-256 426a194f2167f08afd574f3806223cbf6d37f5ca5983c93c7d7640e34153517d." \
+              --target "$GITHUB_SHA"
+          fi
+          gh release view frontline2-v3.3.3-code19 --json tagName,isPrerelease,isDraft,assets,url
