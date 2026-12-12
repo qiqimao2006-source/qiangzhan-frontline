@@ -1,0 +1,137 @@
+{
+ "channel": "frontline2",
+ "package": "com.qiqimao.frontline2",
+ "versionCode": 8,
+ "versionName": "3.2.2",
+ "file": "frontline2-3.2.2.apk",
+ "size": 131036212,
+ "sha256": "ffc819663555d9ae97b98b383c85c3ce39e303a6cfbd760c45c734651edb0ab6",
+ "part_size": 5242880,
+ "parts": [
+  {
+   "name": "part-00",
+   "size": 5242880,
+   "sha256": "71cda977c7943fa7632dc87dd69920d0b1590b4543c35838d07f027680122767"
+  },
+  {
+   "name": "part-01",
+   "size": 5242880,
+   "sha256": "02a4b3c059b3eb14a7b55f572984b88bff2dbb5065d405c7646b9d23a270ad0a"
+  },
+  {
+   "name": "part-02",
+   "size": 5242880,
+   "sha256": "0d966213222dd3883f049f90bc75c131c08d908df94033a0fd35fdc89b8d35ea"
+  },
+  {
+   "name": "part-03",
+   "size": 5242880,
+   "sha256": "479a5856dfc5a87d0e0de36462b1a609d3b15f55c81564230d703db3f3278f77"
+  },
+  {
+   "name": "part-04",
+   "size": 5242880,
+   "sha256": "2fa0231eabedc821f3293588a56f30fc8b88889263ab9fd966c263b5d324c1c7"
+  },
+  {
+   "name": "part-05",
+   "size": 5242880,
+   "sha256": "2fc16f23632d9544190c40bebd983407275c9b0f48f8065db497c5de5882edfd"
+  },
+  {
+   "name": "part-06",
+   "size": 5242880,
+   "sha256": "b85bf0a4f2c265036846858174a898655b5c4f6c7df7b19d4d77d92907287e73"
+  },
+  {
+   "name": "part-07",
+   "size": 5242880,
+   "sha256": "a68753856c0f79a1482cc1c070f759799bf1066ec346fa6e71cf688eca2d60c1"
+  },
+  {
+   "name": "part-08",
+   "size": 5242880,
+   "sha256": "f82f5a7ef7d61d6b2eb322059307c96bbf7130ffba165590c646d75a6c2622ea"
+  },
+  {
+   "name": "part-09",
+   "size": 5242880,
+   "sha256": "5e64ca5461b37883eb0bcef0be81883e6705d4502342a2c60584d414f1804774"
+  },
+  {
+   "name": "part-10",
+   "size": 5242880,
+   "sha256": "12cd3ffc6ffa699c4a529b925ca2b8aaae85628f4bd833026010519bf0d0697c"
+  },
+  {
+   "name": "part-11",
+   "size": 5242880,
+   "sha256": "f40e38ad206d319c3128d8e3538c77e8531891845239dff12b80f281a86eb803"
+  },
+  {
+   "name": "part-12",
+   "size": 5242880,
+   "sha256": "db1d851e6c904c3957786bf33ccf0899cb219e166cb7f1a06ecd2a4edea5accb"
+  },
+  {
+   "name": "part-13",
+   "size": 5242880,
+   "sha256": "1e8f6a115b6dbb03e2ceceb1df743aa6217397cec7bcb439bd2f05bb7cc5e697"
+  },
+  {
+   "name": "part-14",
+   "size": 5242880,
+   "sha256": "4dcda97327ae61833bf3fba5719e21077173bcca8f69d33ded087aeccf75eaa2"
+  },
+  {
+   "name": "part-15",
+   "size": 5242880,
+   "sha256": "93015c134fb00119ce7599294641020a0155425bb62d4683b4e7ee2f086fd8ca"
+  },
+  {
+   "name": "part-16",
+   "size": 5242880,
+   "sha256": "3431a91f50d77a62ecb5d6eb6ac9ca9762592d9b0fe67356a71d4288b56fec8b"
+  },
+  {
+   "name": "part-17",
+   "size": 5242880,
+   "sha256": "2e18f94e48eb2e14d483307d35464a95038faaa2fbf34ec3f6661fd24abb69b1"
+  },
+  {
+   "name": "part-18",
+   "size": 5242880,
+   "sha256": "3a204921312e32539bc31a46fe9ba202ba2ced477122de94e61f076bfe7341b2"
+  },
+  {
+   "name": "part-19",
+   "size": 5242880,
+   "sha256": "62aaba4fe7cdf358d45e82c7f2bd78a825c40373acfc77035e953321dec20461"
+  },
+  {
+   "name": "part-20",
+   "size": 5242880,
+   "sha256": "4d61ac15db4f460a306631a5fe5dcfdfaa87c666eee222e62c6f465ec2dc2c33"
+  },
+  {
+   "name": "part-21",
+   "size": 5242880,
+   "sha256": "7bf76b24b659224b9e34e3367e466198e6c6f5636df88be8b7a888f75a6c8623"
+  },
+  {
+   "name": "part-22",
+   "size": 5242880,
+   "sha256": "6efab7aefc2add5cb8eba717d23f1b08a4d633450eef25ace447a33c35746ab8"
+  },
+  {
+   "name": "part-23",
+   "size": 5242880,
+   "sha256": "8f7c4281bcfa9275eed427436516e356b51139e498bbb70f254e741aeb189c3e"
+  },
+  {
+   "name": "part-24",
+   "size": 5207092,
+   "sha256": "b0b32c61a2a2ad8f1dea36adebddb878dd1a176cd5d86aeced4dd7a25a81b8cd"
+  }
+ ]
+}
