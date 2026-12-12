@@ -1,19 +1,19 @@
 {
  "channel": "frontline2",
  "package": "com.qiqimao.frontline2",
- "versionCode": 11,
- "versionName": "3.2.5",
- "version": "3.2.5",
- "notes": "3.2.5：房间界面按参考图重做（橙色创建房间/邀请码加入/房间信息地图/玩家卡片/底部开始退出），背景音乐换6首自由授权柔和曲目低音量轮换，大厅士兵背包细节，投掷物碎玻璃真实轨迹，好友AI可选难度且困难强化，帧时间均匀60帧丝滑，P30Pro下载与测速选线加速，突击开镜拉近怼脸（无边框红点不变）枪托后移，检视换弹手指对位过渡不穿模，狙击开镜平滑过渡，大厅正常持枪与第一人称肩膀修正，红点5级/快速扩容弹匣35发8级解锁。真机帧率/跨网络/下载/音乐听感待实测。",
- "size": 134158887,
- "sha256": "1294515a8982f56f290a440c8b91a024566b9f7bcd335958f229f156bb6512e7",
+ "versionCode": 12,
+ "versionName": "3.2.6",
+ "version": "3.2.6",
+ "notes": "3.2.6：手枪检视穿模修复（拉套筒手指贴防滑纹、弹匣手握底座弧线抽插、右手不穿套筒/扳机护圈）；突击弹匣加厚、检视拔出加长看清顶部子弹；狙击开镜与突击同一套举枪曲线时序（上肩贴腮、眼睛靠近目镜、镜片圆渐大倍率渐入，退出反向放下），目镜/物镜镜片在镜筒真实前后端、镜片圆与实体镜筒同轴对齐、出瞳距离真实；投掷物可取消投掷（拉环蓄力后收回不误投，界面有取消按钮提示），投掷手与持枪手一致不畸形；突击瞄具再靠近视角（1.5倍全息/棱镜2倍/机械瞄，无边框红点不变），棱镜镜内黑色横杠与导轨入镜修复、分划更清晰。真机帧率/手感/跨网络待实测。",
+ "size": 134203943,
+ "sha256": "a153a66449db6f3af72dbdc085d47de89f50e62e9885cfe82941d9a46c295391",
  "force": false,
  "minVersionCode": 0,
  "chunks": {
-  "tag": "frontline2-v3.2.5-code11",
-  "manifest": "frontline2/apk/11/manifest.json",
+  "tag": "frontline2-v3.2.6-code12",
+  "manifest": "frontline2/apk/12/manifest.json",
   "part_size": 5242880,
   "count": 26
  },
- "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.2.5-code11/frontline2-3.2.5.apk"
+ "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.2.6-code12/frontline2-3.2.6.apk"
 }
