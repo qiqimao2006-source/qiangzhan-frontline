@@ -1,23 +1,23 @@
 {
  "channel": "frontline2",
  "package": "com.qiqimao.frontline2",
- "versionCode": 15,
- "versionName": "3.2.9",
- "version": "3.2.9",
- "notes": "3.2.9：好友联机改中继优先（不同Wi-Fi/运营商数据默认走免费MQTT中继、不打洞，邀请码不变，房主权威，断线自动重连）；联机界面简化，1V1与好友AI各自独立创建/邀请码加入，删除多余选项。大厅人物只保持斜持枪一个动作+小幅度呼吸，左手正确握护木；装备颜色跟随迷彩变色。检视胳膊肘穿模修复；狙击开镜重做（端枪对轴、眼睛靠近镜筒、平滑不跳、镜外环境可见）。更新下载：30条镜像测速、块增量、浏览器直达即时反馈。真机跨网络联机与观感待实测。\n右上角队友信息改参考图样式（编号彩色牌+名字+血条）；地图选图/加载图换当前版本实景截图。\n大厅音乐换现代军事风格6首公开授权真实音乐（Kevin MacLeod，CC BY 4.0，非AI合成）轮换；卡顿排查：对局预载不再加载大厅音乐、远距士兵模型后台预载、阴影图集不重复重分配、队友血条减少重建。",
- "size": 135977489,
- "sha256": "450dbf4f8b3d06676c39015d9b2136904ee6f221c1cdc08af58e9e670916e71d",
+ "versionCode": 16,
+ "versionName": "3.3.0",
+ "version": "3.3.0",
+ "notes": "3.3.0：挥刀动作重做（蓄力斜劈、左右交替、命中与破空声同步）；界面照参考风格黑金编号模式列表，联机双页签；大厅左手护木实体防穿模、枪横胸前自然持枪；玩家主页角色信息页，相册自定义头像、改名保留等级战绩；华为P30 Pro专项性能（目标50帧、最低37、清晰不马赛克）。真机帧数与观感待实测。",
+ "size": 135985681,
+ "sha256": "53e108d176fcfe029edb46430f88498cfe51646f3438794d4881d70b40dbb14d",
  "force": false,
  "minVersionCode": 0,
  "chunks": {
-  "tag": "frontline2-v3.2.9-code15",
-  "manifest": "frontline2/apk/15/manifest.json",
+  "tag": "frontline2-v3.3.0-code16",
+  "manifest": "frontline2/apk/16/manifest.json",
   "part_size": 5242880,
   "count": 26
  },
  "delta": {
-  "blocks": "frontline2/apk/15/blocks.json",
+  "blocks": "frontline2/apk/16/blocks.json",
   "block_size": 262144
  },
- "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.2.9-code15/frontline2-3.2.9.apk"
+ "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.3.0-code16/frontline2-3.3.0.apk"
 }
