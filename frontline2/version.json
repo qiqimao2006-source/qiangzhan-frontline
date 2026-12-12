@@ -1,19 +1,19 @@
 {
  "channel": "frontline2",
  "package": "com.qiqimao.frontline2",
- "versionCode": 7,
- "versionName": "3.2.1",
- "version": "3.2.1",
- "notes": "3.2.1：对战性能优化（HUD绘制约281→60、物理/感知/粒子预算、动态分辨率更快生效，目标对战40帧以上待真机验证）；士兵对局约1.3万面、远距8k、大厅高清模型与自然持枪姿势，大厅背景与按键质感提升，新游戏图标；AI团队协作与单兵作战能力加强；新增好友联机：同一Wi-Fi局域网1V1/双人对5AI、邀请码、语音（在线邀请码需信令服务器与WebRTC插件，暂未开放，界面会明确提示）；北横街烟酒店机器人导航修复；瞄具、检视、音效与地图细节多项修正。",
- "size": 127774308,
- "sha256": "3df49d07774cc84294dcfbbb716d3855b47b824d1835544190573cd924305b06",
+ "versionCode": 8,
+ "versionName": "3.2.2",
+ "version": "3.2.2",
+ "notes": "3.2.2：性能深挖（动态分辨率快速纠偏、HUD零回读、每发开销与draw call削减，目标对战40帧以上待nova7真机验证）；场景透明修复；好友AI对战（最多3人）与好友1V1正式包集成WebRTC+免费信令、6位邀请码、STUN/ICE、TURN中继配置（跨网络双真机未验证）；更新下载线路测速选线、断点续传不倒退、整包浏览器直达下载；第一人称手部/手指骨骼规格、前握把握持、枪膛与保险拨杆、开镜过渡；水特效缩小、碎玻璃与爆炸音效、烟雾弹8秒；汽车/小店/加油站残骸与地图卡点、悬空招牌字修复；图标与大厅质感提升。",
+ "size": 131036212,
+ "sha256": "ffc819663555d9ae97b98b383c85c3ce39e303a6cfbd760c45c734651edb0ab6",
  "force": false,
  "minVersionCode": 0,
  "chunks": {
-  "tag": "frontline2-v3.2.1-code7",
-  "manifest": "frontline2/apk/7/manifest.json",
+  "tag": "frontline2-v3.2.2-code8",
+  "manifest": "frontline2/apk/8/manifest.json",
   "part_size": 5242880,
   "count": 25
  },
- "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.2.1-code7/frontline2-3.2.1.apk"
+ "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.2.2-code8/frontline2-3.2.2.apk"
 }
