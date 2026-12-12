@@ -1,19 +1,23 @@
 {
  "channel": "frontline2",
  "package": "com.qiqimao.frontline2",
- "versionCode": 13,
- "versionName": "3.2.7",
- "version": "3.2.7",
- "notes": "3.2.7：联机稳定性修复（暂停菜单不再冻结网络、ENet直连超时放宽、心跳容忍25秒、局域网断线自动重连保位）；连接异常弹窗可关闭、状态保留右上角、退出对局自动清理不残留；单机不再误弹联机异常；两设备同Wi-Fi直连入口默认展开推荐，跨网络走P2P直连优先、TURN兜底。真机双设备待实测。",
- "size": 134203943,
- "sha256": "f701dc9a44a21efc25da25ee9be34898403cd95b40bb00d293f18d60b98cdda2",
+ "versionCode": 15,
+ "versionName": "3.2.9",
+ "version": "3.2.9",
+ "notes": "3.2.9：好友联机改中继优先（不同Wi-Fi/运营商数据默认走免费MQTT中继、不打洞，邀请码不变，房主权威，断线自动重连）；联机界面简化，1V1与好友AI各自独立创建/邀请码加入，删除多余选项。大厅人物只保持斜持枪一个动作+小幅度呼吸，左手正确握护木；装备颜色跟随迷彩变色。检视胳膊肘穿模修复；狙击开镜重做（端枪对轴、眼睛靠近镜筒、平滑不跳、镜外环境可见）。更新下载：30条镜像测速、块增量、浏览器直达即时反馈。真机跨网络联机与观感待实测。\n右上角队友信息改参考图样式（编号彩色牌+名字+血条）；地图选图/加载图换当前版本实景截图。\n大厅音乐换现代军事风格6首公开授权真实音乐（Kevin MacLeod，CC BY 4.0，非AI合成）轮换；卡顿排查：对局预载不再加载大厅音乐、远距士兵模型后台预载、阴影图集不重复重分配、队友血条减少重建。",
+ "size": 135977489,
+ "sha256": "450dbf4f8b3d06676c39015d9b2136904ee6f221c1cdc08af58e9e670916e71d",
  "force": false,
  "minVersionCode": 0,
  "chunks": {
-  "tag": "frontline2-v3.2.7-code13",
-  "manifest": "frontline2/apk/13/manifest.json",
+  "tag": "frontline2-v3.2.9-code15",
+  "manifest": "frontline2/apk/15/manifest.json",
   "part_size": 5242880,
   "count": 26
  },
- "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.2.7-code13/frontline2-3.2.7.apk"
+ "delta": {
+  "blocks": "frontline2/apk/15/blocks.json",
+  "block_size": 262144
+ },
+ "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.2.9-code15/frontline2-3.2.9.apk"
 }
