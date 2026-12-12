@@ -1,23 +1,23 @@
 {
  "channel": "frontline2",
  "package": "com.qiqimao.frontline2",
- "versionCode": 16,
- "versionName": "3.3.0",
- "version": "3.3.0",
- "notes": "3.3.0：挥刀动作重做（蓄力斜劈、左右交替、命中与破空声同步）；界面照参考风格黑金编号模式列表，联机双页签；大厅左手护木实体防穿模、枪横胸前自然持枪；玩家主页角色信息页，相册自定义头像、改名保留等级战绩；华为P30 Pro专项性能（目标50帧、最低37、清晰不马赛克）。真机帧数与观感待实测。",
- "size": 135985681,
- "sha256": "53e108d176fcfe029edb46430f88498cfe51646f3438794d4881d70b40dbb14d",
+ "versionCode": 17,
+ "versionName": "3.3.1",
+ "version": "3.3.1",
+ "notes": "3.3.1：更新下载选线重做（华为P30 Pro无进度修复：缓存不锁死、重测轮换探索30条线路、增量段分线看门狗实时进度、整包/浏览器5线赛线选最快、停滞冷却切线）；整包探活防404（线路404不打开浏览器、提示游戏内更新）；检测更新界面新增「一键直达安装包」，点击立即反馈、赛线1.8秒内打开浏览器直达安装包文件。真机下载速度与2秒观感待实测。",
+ "size": 136002065,
+ "sha256": "9b278e2e5c306cf7d7ff53d64a8c01aa8dbc9dbd88792d5d8236fd04abf2ec2e",
  "force": false,
  "minVersionCode": 0,
  "chunks": {
-  "tag": "frontline2-v3.3.0-code16",
-  "manifest": "frontline2/apk/16/manifest.json",
+  "tag": "frontline2-v3.3.1-code17",
+  "manifest": "frontline2/apk/17/manifest.json",
   "part_size": 5242880,
   "count": 26
  },
  "delta": {
-  "blocks": "frontline2/apk/16/blocks.json",
+  "blocks": "frontline2/apk/17/blocks.json",
   "block_size": 262144
  },
- "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.3.0-code16/frontline2-3.3.0.apk"
+ "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.3.1-code17/frontline2-3.3.1.apk"
 }
