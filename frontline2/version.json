@@ -1,19 +1,19 @@
 {
  "channel": "frontline2",
  "package": "com.qiqimao.frontline2",
- "versionCode": 8,
- "versionName": "3.2.2",
- "version": "3.2.2",
- "notes": "3.2.2：性能深挖（动态分辨率快速纠偏、HUD零回读、每发开销与draw call削减，目标对战40帧以上待nova7真机验证）；场景透明修复；好友AI对战（最多3人）与好友1V1正式包集成WebRTC+免费信令、6位邀请码、STUN/ICE、TURN中继配置（跨网络双真机未验证）；更新下载线路测速选线、断点续传不倒退、整包浏览器直达下载；第一人称手部/手指骨骼规格、前握把握持、枪膛与保险拨杆、开镜过渡；水特效缩小、碎玻璃与爆炸音效、烟雾弹8秒；汽车/小店/加油站残骸与地图卡点、悬空招牌字修复；图标与大厅质感提升。",
- "size": 131036212,
- "sha256": "ffc819663555d9ae97b98b383c85c3ce39e303a6cfbd760c45c734651edb0ab6",
+ "versionCode": 9,
+ "versionName": "3.2.3",
+ "version": "3.2.3",
+ "notes": "3.2.3 联机与性能专项：好友雕像修复（远程动作/姿态/武器同步）、连接状态与重连提示、不会误退单机、断线恢复、联机界面重做；低端安卓性能瓶颈定位、三档目标帧率（低30/中45/高60）与自动适配、FPS 开关与帧率上限。跨网络真机与真机帧率仍待实测验证。",
+ "size": 131060788,
+ "sha256": "a950f8b9ca25daa4106ce404cc38f710c2c54e25cbd3a9672ed4d1df2b6a9690",
  "force": false,
  "minVersionCode": 0,
  "chunks": {
-  "tag": "frontline2-v3.2.2-code8",
-  "manifest": "frontline2/apk/8/manifest.json",
+  "tag": "frontline2-v3.2.3-code9",
+  "manifest": "frontline2/apk/9/manifest.json",
   "part_size": 5242880,
   "count": 25
  },
- "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.2.2-code8/frontline2-3.2.2.apk"
+ "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.2.3-code9/frontline2-3.2.3.apk"
 }
