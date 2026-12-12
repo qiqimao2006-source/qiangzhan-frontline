@@ -1,19 +1,19 @@
 {
  "channel": "frontline2",
  "package": "com.qiqimao.frontline2",
- "versionCode": 6,
- "versionName": "3.2.0",
- "version": "3.2.0",
- "notes": "3.2.0 大更新：手榴弹爆炸声与读秒、三类投掷物一眼分清；室内狙击/手枪/步枪枪声重做；狙击枪与废弃汽车高清重建；换弹/拉栓手部完整动作、手不再异形、弹匣恢复；AI 开火先转身、受击盒贴合模型；加油站油箱7枪引爆并持续燃烧；双层小店二层封死；花店花卉、建筑转角、道具细节、卫浴、工厂楼梯重做；全地图悬空/材质/色块/黑线/室内垃圾桶/穿窗水管/不明建模审计清理；室内按用途分区；废弃楼残破化；茶铺卡点与黑线修复。",
- "size": 93487294,
- "sha256": "18f59b4ad3617d2160545f211e41fe30dfa34c0a2442f517f81d59bba36ddc29",
- "force": true,
+ "versionCode": 7,
+ "versionName": "3.2.1",
+ "version": "3.2.1",
+ "notes": "3.2.1：对战性能优化（HUD绘制约281→60、物理/感知/粒子预算、动态分辨率更快生效，目标对战40帧以上待真机验证）；士兵对局约1.3万面、远距8k、大厅高清模型与自然持枪姿势，大厅背景与按键质感提升，新游戏图标；AI团队协作与单兵作战能力加强；新增好友联机：同一Wi-Fi局域网1V1/双人对5AI、邀请码、语音（在线邀请码需信令服务器与WebRTC插件，暂未开放，界面会明确提示）；北横街烟酒店机器人导航修复；瞄具、检视、音效与地图细节多项修正。",
+ "size": 127774308,
+ "sha256": "3df49d07774cc84294dcfbbb716d3855b47b824d1835544190573cd924305b06",
+ "force": false,
  "minVersionCode": 0,
  "chunks": {
-  "tag": "frontline2-v3.2.0-code6",
-  "manifest": "frontline2/apk/6/manifest.json",
+  "tag": "frontline2-v3.2.1-code7",
+  "manifest": "frontline2/apk/7/manifest.json",
   "part_size": 5242880,
-  "count": 18
+  "count": 25
  },
- "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.2.0-code6/frontline2-3.2.0.apk"
+ "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.2.1-code7/frontline2-3.2.1.apk"
 }
