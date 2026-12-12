@@ -1,19 +1,19 @@
 {
  "channel": "frontline2",
  "package": "com.qiqimao.frontline2",
- "versionCode": 10,
- "versionName": "3.2.4",
- "version": "3.2.4",
- "notes": "3.2.4：联机击杀姓名/玩家状态/对局麦克风，华为P20Pro以后与nova12帧率档（低40/中55/高70，实际目标≥选择档70%），空心石头/砖墙/悬空墙板/荧光球修复，大厅与检视手臂修复，狙击检视抽弹匣看子弹转枪拉栓、实体镜筒开镜，1.5全息与棱镜2倍拉近，大陆下载多线加速防卡死切线续传与分块复用，6首背景音乐轮换。真机帧率/跨网络/下载速度待实测。",
- "size": 132663785,
- "sha256": "ff1fc4bcba31ef798ea16755d697e02bceabf2ccae7822bda2a3514ba7117642",
+ "versionCode": 11,
+ "versionName": "3.2.5",
+ "version": "3.2.5",
+ "notes": "3.2.5：房间界面按参考图重做（橙色创建房间/邀请码加入/房间信息地图/玩家卡片/底部开始退出），背景音乐换6首自由授权柔和曲目低音量轮换，大厅士兵背包细节，投掷物碎玻璃真实轨迹，好友AI可选难度且困难强化，帧时间均匀60帧丝滑，P30Pro下载与测速选线加速，突击开镜拉近怼脸（无边框红点不变）枪托后移，检视换弹手指对位过渡不穿模，狙击开镜平滑过渡，大厅正常持枪与第一人称肩膀修正，红点5级/快速扩容弹匣35发8级解锁。真机帧率/跨网络/下载/音乐听感待实测。",
+ "size": 134158887,
+ "sha256": "1294515a8982f56f290a440c8b91a024566b9f7bcd335958f229f156bb6512e7",
  "force": false,
  "minVersionCode": 0,
  "chunks": {
-  "tag": "frontline2-v3.2.4-code10",
-  "manifest": "frontline2/apk/10/manifest.json",
+  "tag": "frontline2-v3.2.5-code11",
+  "manifest": "frontline2/apk/11/manifest.json",
   "part_size": 5242880,
   "count": 26
  },
- "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.2.4-code10/frontline2-3.2.4.apk"
+ "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.2.5-code11/frontline2-3.2.5.apk"
 }
