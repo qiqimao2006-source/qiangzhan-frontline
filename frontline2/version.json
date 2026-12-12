@@ -1,23 +1,23 @@
 {
  "channel": "frontline2",
  "package": "com.qiqimao.frontline2",
- "versionCode": 17,
- "versionName": "3.3.1",
- "version": "3.3.1",
- "notes": "3.3.1：更新下载选线重做（华为P30 Pro无进度修复：缓存不锁死、重测轮换探索30条线路、增量段分线看门狗实时进度、整包/浏览器5线赛线选最快、停滞冷却切线）；整包探活防404（线路404不打开浏览器、提示游戏内更新）；检测更新界面新增「一键直达安装包」，点击立即反馈、赛线1.8秒内打开浏览器直达安装包文件。真机下载速度与2秒观感待实测。",
- "size": 136002065,
- "sha256": "9b278e2e5c306cf7d7ff53d64a8c01aa8dbc9dbd88792d5d8236fd04abf2ec2e",
+ "versionCode": 18,
+ "versionName": "3.3.2",
+ "version": "3.3.2",
+ "notes": "3.3.2：联机延迟/断联再优化（死连接14秒早发现切换、客人5秒本节点重敲门、重连8次约90秒恢复窗口、记住上次成功中继节点、抗队列积压丢旧状态/语音包、关键消息按实测延迟自适应重发、好线路状态频率25/18Hz）；联机语音改听筒/麦克风双圆钮（听筒默认打开收听全部、麦克风默认关闭带红色禁音徽标，房间与对局同步）；华为P30Pro专项性能第二轮（追55帧、动态环反应更快、防清晰度横跳、粒子/远景再收，不降清晰度下限）；大厅右手改环抱握把不再平贴固定、呼吸微动，左手改手掌握住护木不再托着；玩家主页点士兵在右侧放大上半身、再点还原，可拖动旋转。真机联机延迟/断联、语音收听开麦、P30Pro帧数与大厅观感待实测。",
+ "size": 136010257,
+ "sha256": "d0ae35c075fa54d7a5c53cde204e110be0311704f2f4f535a7a6d0ab46a524c3",
  "force": false,
  "minVersionCode": 0,
  "chunks": {
-  "tag": "frontline2-v3.3.1-code17",
-  "manifest": "frontline2/apk/17/manifest.json",
+  "tag": "frontline2-v3.3.2-code18",
+  "manifest": "frontline2/apk/18/manifest.json",
   "part_size": 5242880,
   "count": 26
  },
  "delta": {
-  "blocks": "frontline2/apk/17/blocks.json",
+  "blocks": "frontline2/apk/18/blocks.json",
   "block_size": 262144
  },
- "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.3.1-code17/frontline2-3.3.1.apk"
+ "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.3.2-code18/frontline2-3.3.2.apk"
 }
