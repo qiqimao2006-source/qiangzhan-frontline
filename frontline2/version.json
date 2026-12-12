@@ -1,19 +1,19 @@
 {
  "channel": "frontline2",
  "package": "com.qiqimao.frontline2",
- "versionCode": 9,
- "versionName": "3.2.3",
- "version": "3.2.3",
- "notes": "3.2.3 联机与性能专项：好友雕像修复（远程动作/姿态/武器同步）、连接状态与重连提示、不会误退单机、断线恢复、联机界面重做；低端安卓性能瓶颈定位、三档目标帧率（低30/中45/高60）与自动适配、FPS 开关与帧率上限。跨网络真机与真机帧率仍待实测验证。",
- "size": 131060788,
- "sha256": "a950f8b9ca25daa4106ce404cc38f710c2c54e25cbd3a9672ed4d1df2b6a9690",
+ "versionCode": 10,
+ "versionName": "3.2.4",
+ "version": "3.2.4",
+ "notes": "3.2.4：联机击杀姓名/玩家状态/对局麦克风，华为P20Pro以后与nova12帧率档（低40/中55/高70，实际目标≥选择档70%），空心石头/砖墙/悬空墙板/荧光球修复，大厅与检视手臂修复，狙击检视抽弹匣看子弹转枪拉栓、实体镜筒开镜，1.5全息与棱镜2倍拉近，大陆下载多线加速防卡死切线续传与分块复用，6首背景音乐轮换。真机帧率/跨网络/下载速度待实测。",
+ "size": 132663785,
+ "sha256": "ff1fc4bcba31ef798ea16755d697e02bceabf2ccae7822bda2a3514ba7117642",
  "force": false,
  "minVersionCode": 0,
  "chunks": {
-  "tag": "frontline2-v3.2.3-code9",
-  "manifest": "frontline2/apk/9/manifest.json",
+  "tag": "frontline2-v3.2.4-code10",
+  "manifest": "frontline2/apk/10/manifest.json",
   "part_size": 5242880,
-  "count": 25
+  "count": 26
  },
- "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.2.3-code9/frontline2-3.2.3.apk"
+ "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.2.4-code10/frontline2-3.2.4.apk"
 }
