@@ -1,19 +1,19 @@
 {
  "channel": "frontline2",
  "package": "com.qiqimao.frontline2",
- "versionCode": 12,
- "versionName": "3.2.6",
- "version": "3.2.6",
- "notes": "3.2.6：手枪检视穿模修复（拉套筒手指贴防滑纹、弹匣手握底座弧线抽插、右手不穿套筒/扳机护圈）；突击弹匣加厚、检视拔出加长看清顶部子弹；狙击开镜与突击同一套举枪曲线时序（上肩贴腮、眼睛靠近目镜、镜片圆渐大倍率渐入，退出反向放下），目镜/物镜镜片在镜筒真实前后端、镜片圆与实体镜筒同轴对齐、出瞳距离真实；投掷物可取消投掷（拉环蓄力后收回不误投，界面有取消按钮提示），投掷手与持枪手一致不畸形；突击瞄具再靠近视角（1.5倍全息/棱镜2倍/机械瞄，无边框红点不变），棱镜镜内黑色横杠与导轨入镜修复、分划更清晰。真机帧率/手感/跨网络待实测。",
+ "versionCode": 13,
+ "versionName": "3.2.7",
+ "version": "3.2.7",
+ "notes": "3.2.7：联机稳定性修复（暂停菜单不再冻结网络、ENet直连超时放宽、心跳容忍25秒、局域网断线自动重连保位）；连接异常弹窗可关闭、状态保留右上角、退出对局自动清理不残留；单机不再误弹联机异常；两设备同Wi-Fi直连入口默认展开推荐，跨网络走P2P直连优先、TURN兜底。真机双设备待实测。",
  "size": 134203943,
- "sha256": "a153a66449db6f3af72dbdc085d47de89f50e62e9885cfe82941d9a46c295391",
+ "sha256": "f701dc9a44a21efc25da25ee9be34898403cd95b40bb00d293f18d60b98cdda2",
  "force": false,
  "minVersionCode": 0,
  "chunks": {
-  "tag": "frontline2-v3.2.6-code12",
-  "manifest": "frontline2/apk/12/manifest.json",
+  "tag": "frontline2-v3.2.7-code13",
+  "manifest": "frontline2/apk/13/manifest.json",
   "part_size": 5242880,
   "count": 26
  },
- "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.2.6-code12/frontline2-3.2.6.apk"
+ "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontline2-v3.2.7-code13/frontline2-3.2.7.apk"
 }
