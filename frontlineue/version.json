@@ -1,0 +1,16 @@
+{
+ "channel": "frontlineue",
+ "package": "com.qiqimao.frontlineue",
+ "versionCode": 42,
+ "versionName": "3.0.39",
+ "version": "3.0.39",
+ "notes": "3.0.39 lobby restored to old layout; fixed joystick, tap ADS/lean, normal jump physics, gas station explosion. Device feel/FPS/multiplayer to verify.",
+ "apkSizeBytes": 180193449,
+ "size": 180193449,
+ "apkSha256": "d8e4bc4be6b557198d52726f87816b1394868890b841286b191740fbb8729fc1",
+ "sha256": "d8e4bc4be6b557198d52726f87816b1394868890b841286b191740fbb8729fc1",
+ "force": false,
+ "minVersionCode": 0,
+ "apkUrl": "https://ghfast.top/https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontlineue-v3.0.39-code42/frontlineue-3.0.39.apk",
+ "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontlineue-v3.0.39-code42/frontlineue-3.0.39.apk"
+}
