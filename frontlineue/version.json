@@ -1,16 +1,20 @@
 {
  "channel": "frontlineue",
  "package": "com.qiqimao.frontlineue",
- "versionCode": 42,
- "versionName": "3.0.39",
- "version": "3.0.39",
- "notes": "3.0.39 lobby restored to old layout; fixed joystick, tap ADS/lean, normal jump physics, gas station explosion. Device feel/FPS/multiplayer to verify.",
- "apkSizeBytes": 180193449,
- "size": 180193449,
- "apkSha256": "d8e4bc4be6b557198d52726f87816b1394868890b841286b191740fbb8729fc1",
- "sha256": "d8e4bc4be6b557198d52726f87816b1394868890b841286b191740fbb8729fc1",
+ "versionCode": 145,
+ "versionName": "3.6.1",
+ "version": "3.6.1",
+ "notes": "3.6.1: 41-45s force-exit hardening (music/update breadcrumbs, 5s diag heartbeat, shorter update scan) + 430 map / 431 key layout. Device >5min verification pending.",
+ "apkSizeBytes": 233167432,
+ "size": 233167432,
+ "apkSha256": "83123d80d59ad8df59f838b22867a77bfd881bcc44455313cbaf9fdd1681e4b0",
+ "sha256": "83123d80d59ad8df59f838b22867a77bfd881bcc44455313cbaf9fdd1681e4b0",
  "force": false,
  "minVersionCode": 0,
- "apkUrl": "https://ghfast.top/https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontlineue-v3.0.39-code42/frontlineue-3.0.39.apk",
- "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontlineue-v3.0.39-code42/frontlineue-3.0.39.apk"
+ "apkUrl": "https://ghfast.top/https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontlineue-v3.6.1-code145/frontlineue-3.6.1.apk",
+ "apk": "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontlineue-v3.6.1-code145/frontlineue-3.6.1.apk",
+ "apkUrls": [
+  "https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontlineue-v3.6.1-code145/frontlineue-3.6.1.apk",
+  "https://gh-proxy.com/https://github.com/qiqimao2006-source/qiangzhan-frontline/releases/download/frontlineue-v3.6.1-code145/frontlineue-3.6.1.apk"
+ ]
 }
