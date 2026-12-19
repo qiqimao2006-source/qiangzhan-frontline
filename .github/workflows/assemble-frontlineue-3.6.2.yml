@@ -1,0 +1,37 @@
+name: Assemble frontlineue 3.6.2 APK
+on:
+  push:
+    paths:
+      - ".github/workflows/assemble-frontlineue-3.6.2.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download parts, assemble, verify
+        run: |
+          set -euo pipefail
+          curl -fL -o part-00 "https://muse.ai/files/1427159553822084/1035723986276105/fo3v4ajj8e3fo4ufy6kb3pum/part-00"
+          curl -fL -o part-01 "https://muse.ai/files/1427159553822084/1506600201407755/hhua22e3f8s774knxzkcvamm/part-01"
+          curl -fL -o part-02 "https://muse.ai/files/1427159553822084/2095435357822541/7vuxs9pj0nt35xdxbolosxht/part-02"
+          curl -fL -o part-03 "https://muse.ai/files/1427159553822084/2195796174351689/4n9upyz7wk9yphpqg8u4532o/part-03"
+          curl -fL -o part-04 "https://muse.ai/files/1427159553822084/1714349873693216/b370l42jc3hyhgwcyh85tw8l/part-04"
+          curl -fL -o part-05 "https://muse.ai/files/1427159553822084/1706232847720583/avodd0h3oda9vhztiibrvc4z/part-05"
+          cat part-00 part-01 part-02 part-03 part-04 part-05 > frontlineue-3.6.2.apk
+          size=$(stat -c%s frontlineue-3.6.2.apk)
+          echo "size=$size"
+          test "$size" = "233533253"
+          echo "b4d2cfd4b98a8b10f640ac6d5093d025eead94dbb222450c27cc3c6a8a6a24cd  frontlineue-3.6.2.apk" | sha256sum -c -
+            - name: Create release and upload APK
+              env:
+                GH_TOKEN: ${{ github.token }}
+              run: |
+                set -euo pipefail
+                if gh release view frontlineue-v3.6.2-code146 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+                  gh release upload frontlineue-v3.6.2-code146 frontlineue-3.6.2.apk --clobber --repo "$GITHUB_REPOSITORY"
+                else
+                  gh release create frontlineue-v3.6.2-code146 frontlineue-3.6.2.apk --repo "$GITHUB_REPOSITORY" --title "frontlineue 3.6.2 code146" --notes "frontlineue 3.6.2 (versionCode 146, arm64) whole-package direct download. Size 233533253 bytes; SHA-256 b4d2cfd4b98a8b10f640ac6d5093d025eead94dbb222450c27cc3c6a8a6a24cd. UI round: home unopened panels, login v21, silent launch update check, offer only when newer version confirmed, Later suppresses this game entry only, update offer title fully inside top light strip, profile labels, album permission flow, save-loss hardening. Device verification pending." --target "$GITHUB_SHA"
+                fi
+                gh release view frontlineue-v3.6.2-code146 --repo "$GITHUB_REPOSITORY" --json tagName,isPrerelease,isDraft,assets,url
