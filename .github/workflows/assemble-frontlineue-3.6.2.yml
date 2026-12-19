@@ -24,14 +24,14 @@ jobs:
           echo "size=$size"
           test "$size" = "233533253"
           echo "b4d2cfd4b98a8b10f640ac6d5093d025eead94dbb222450c27cc3c6a8a6a24cd  frontlineue-3.6.2.apk" | sha256sum -c -
-            - name: Create release and upload APK
-              env:
-                GH_TOKEN: ${{ github.token }}
-              run: |
-                set -euo pipefail
-                if gh release view frontlineue-v3.6.2-code146 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-                  gh release upload frontlineue-v3.6.2-code146 frontlineue-3.6.2.apk --clobber --repo "$GITHUB_REPOSITORY"
-                else
-                  gh release create frontlineue-v3.6.2-code146 frontlineue-3.6.2.apk --repo "$GITHUB_REPOSITORY" --title "frontlineue 3.6.2 code146" --notes "frontlineue 3.6.2 (versionCode 146, arm64) whole-package direct download. Size 233533253 bytes; SHA-256 b4d2cfd4b98a8b10f640ac6d5093d025eead94dbb222450c27cc3c6a8a6a24cd. UI round: home unopened panels, login v21, silent launch update check, offer only when newer version confirmed, Later suppresses this game entry only, update offer title fully inside top light strip, profile labels, album permission flow, save-loss hardening. Device verification pending." --target "$GITHUB_SHA"
-                fi
-                gh release view frontlineue-v3.6.2-code146 --repo "$GITHUB_REPOSITORY" --json tagName,isPrerelease,isDraft,assets,url
+      - name: Create release and upload APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if gh release view frontlineue-v3.6.2-code146 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload frontlineue-v3.6.2-code146 frontlineue-3.6.2.apk --clobber --repo "$GITHUB_REPOSITORY"
+          else
+            gh release create frontlineue-v3.6.2-code146 frontlineue-3.6.2.apk --repo "$GITHUB_REPOSITORY" --title "frontlineue 3.6.2 code146" --notes "frontlineue 3.6.2 (versionCode 146, arm64) whole-package direct download. Size 233533253 bytes; SHA-256 b4d2cfd4b98a8b10f640ac6d5093d025eead94dbb222450c27cc3c6a8a6a24cd. UI round: home unopened panels, login v21, silent launch update check, offer only when newer version confirmed, Later suppresses this game entry only, update offer title fully inside top light strip, profile labels, album permission flow, save-loss hardening. Device verification pending." --target "$GITHUB_SHA"
+          fi
+          gh release view frontlineue-v3.6.2-code146 --repo "$GITHUB_REPOSITORY" --json tagName,isPrerelease,isDraft,assets,url
