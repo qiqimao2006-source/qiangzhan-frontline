@@ -1,0 +1,37 @@
+name: Assemble frontlineue 3.6.1 APK
+on:
+  push:
+    paths:
+      - ".github/workflows/assemble-frontlineue-3.6.1.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download parts, assemble, verify
+        run: |
+          set -euo pipefail
+          curl -fL -o part-00 "https://muse.ai/files/1427159553822084/1532275472048572/b38mj0ostmqhfgubzbwql5t2/part-00"
+          curl -fL -o part-01 "https://muse.ai/files/1427159553822084/4788024198189825/3y1pvppwuztz8ql1zaan8c7u/part-01"
+          curl -fL -o part-02 "https://muse.ai/files/1427159553822084/1852998165972836/qxaxw4q474aflmxc6meliqmp/part-02"
+          curl -fL -o part-03 "https://muse.ai/files/1427159553822084/2282092715855413/ovohug7e057wiew49fdy7rsa/part-03"
+          curl -fL -o part-04 "https://muse.ai/files/1427159553822084/2369403293891874/4pa1l6l8x0sg2ygc10hizzcd/part-04"
+          curl -fL -o part-05 "https://muse.ai/files/1427159553822084/3738050129703648/vkryq95rmy9jh280hhx01i9q/part-05"
+          cat part-00 part-01 part-02 part-03 part-04 part-05 > frontlineue-3.6.1.apk
+          size=$(stat -c%s frontlineue-3.6.1.apk)
+          echo "size=$size"
+          test "$size" = "233167432"
+          echo "83123d80d59ad8df59f838b22867a77bfd881bcc44455313cbaf9fdd1681e4b0  frontlineue-3.6.1.apk" | sha256sum -c -
+      - name: Create release and upload APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if gh release view frontlineue-v3.6.1-code145 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload frontlineue-v3.6.1-code145 frontlineue-3.6.1.apk --clobber --repo "$GITHUB_REPOSITORY"
+          else
+            gh release create frontlineue-v3.6.1-code145 frontlineue-3.6.1.apk --repo "$GITHUB_REPOSITORY" --title "frontlineue 3.6.1 code145" --notes "frontlineue 3.6.1 (versionCode 145, arm64) whole-package direct download. Size 233167432 bytes; SHA-256 83123d80d59ad8df59f838b22867a77bfd881bcc44455313cbaf9fdd1681e4b0. 41-45s exit hardening + diagnostics; device verification pending." --target "$GITHUB_SHA"
+          fi
+          gh release view frontlineue-v3.6.1-code145 --repo "$GITHUB_REPOSITORY" --json tagName,isPrerelease,isDraft,assets,url
